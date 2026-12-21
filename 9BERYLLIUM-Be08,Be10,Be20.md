@@ -18,7 +18,8 @@
 
 
 ### Class Diagram:
-<img width="809" height="623" alt="UML Draft2 drawio" src="https://github.com/user-attachments/assets/e28a9617-893c-4af6-b3af-763eaa3fa13f" />
+<img width="809" height="623" alt="CS Draft UML2" src="https://github.com/user-attachments/assets/f07d7b27-66df-4793-b03a-c7cf0b7cfb39" />
+
 
 
 ### Goals:
